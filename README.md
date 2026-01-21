@@ -2,6 +2,8 @@
 
 This is a project created in order to implement as much information as possible from two courses that I've picked in my Master's degree -- Machine Learning and Evolutive Systems.
 
+![UI View](assets/ui.png)
+
 ## Features:
 * Agents / birds use neural networks implemented with PyTorch as brains, evolving over generations via a genetic algorithm implementation
 * Tribes / stows are used for competing simultaneously with unique evolutionary hyperparameters:
